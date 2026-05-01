@@ -1,4 +1,4 @@
-# Predicting Old‑Age Financial Preparedness in Uganda
+# Predicting Old‑Age Financial Preparedness in Uganda: *A Machine Learning Analysis of FinScope 2023 Data*
 
 ## Project Overview
 
